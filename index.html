@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Email Assistant Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ai-background" aria-hidden="true">
+      <div class="grid-field"></div>
+      <div class="signal signal-a"></div>
+      <div class="signal signal-b"></div>
+      <div class="scanline"></div>
+    </div>
+
+    <header class="topbar">
+      <a class="brand" href="#">
+        <span>RA</span>
+        ReplyArc
+      </a>
+      <nav aria-label="Demo navigation">
+        <a href="#workspace">Composer</a>
+        <a href="#templates">Templates</a>
+        <a href="#result">Output</a>
+      </nav>
+    </header>
+
+    <main class="app">
+      <section class="hero">
+        <div class="intro">
+          <p class="eyebrow">AI workflow demo</p>
+          <h1>Turn rough notes into polished client replies.</h1>
+          <p>
+            A product-style demo for an AI-assisted email workflow. It helps
+            teams reply faster while keeping tone, scope, and next steps clear.
+          </p>
+          <div class="badges" aria-label="Feature highlights">
+            <span>Client communication</span>
+            <span>Workflow automation</span>
+            <span>AI-ready UI</span>
+          </div>
+        </div>
+
+        <aside class="insight-card" aria-label="Demo metrics">
+          <span class="pulse"></span>
+          <div class="model-label">Model status</div>
+          <strong>Ready</strong>
+          <p>Context scan, tone matching, and scope extraction are active for this demo flow.</p>
+          <div class="mini-meters" aria-label="AI processing indicators">
+            <span style="--value: 92%"></span>
+            <span style="--value: 74%"></span>
+            <span style="--value: 86%"></span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="ai-console" aria-label="AI analysis console">
+        <div class="console-header">
+          <span class="console-dot"></span>
+          AI draft analysis
+        </div>
+        <div class="console-grid">
+          <div>
+            <span>Intent</span>
+            <strong id="intentValue">Project request</strong>
+          </div>
+          <div>
+            <span>Risk</span>
+            <strong id="riskValue">Low</strong>
+          </div>
+          <div>
+            <span>Suggested next step</span>
+            <strong id="nextStepValue">Confirm scope</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="neural-board" aria-label="AI processing board">
+        <div class="neural-map">
+          <span class="node node-a"></span>
+          <span class="node node-b"></span>
+          <span class="node node-c"></span>
+          <span class="node node-d"></span>
+          <span class="link link-a"></span>
+          <span class="link link-b"></span>
+          <span class="link link-c"></span>
+        </div>
+        <div class="thinking-steps">
+          <div><span></span>Extracting client intent</div>
+          <div><span></span>Checking scope and deadline risk</div>
+          <div><span></span>Matching tone to business context</div>
+        </div>
+      </section>
+
+      <section id="templates" class="templates" aria-label="Quick templates">
+        <button class="template active" type="button" data-template="contact">
+          <span>Bug fix</span>
+          Contact form and mobile layout
+        </button>
+        <button class="template" type="button" data-template="deadline">
+          <span>Scope reply</span>
+          Timeline and deliverables
+        </button>
+        <button class="template" type="button" data-template="followup">
+          <span>Follow-up</span>
+          Waiting for client approval
+        </button>
+      </section>
+
+      <section id="workspace" class="workspace">
+        <div class="panel">
+          <div class="panel-heading">
+            <span>Input</span>
+            <strong>Client notes</strong>
+          </div>
+          <div class="context-chips" aria-label="Context tags">
+            <span>Scope</span>
+            <span>Deadline</span>
+            <span>Client reply</span>
+          </div>
+          <textarea id="notes">Client asked if we can fix the contact form and make the mobile layout cleaner by Friday.</textarea>
+
+          <label for="tone">Tone</label>
+          <select id="tone">
+            <option value="professional">Professional</option>
+            <option value="friendly">Friendly</option>
+            <option value="concise">Concise</option>
+          </select>
+
+          <button id="generateButton" type="button">Generate email</button>
+        </div>
+
+        <div class="panel output">
+          <div class="panel-heading">
+            <div>
+              <span>Output</span>
+              <strong>Generated reply</strong>
+            </div>
+            <button id="copyButton" class="icon-button" type="button">Copy</button>
+          </div>
+          <div class="mail-meta">
+            <span>To: Client</span>
+            <span>Subject: Project update</span>
+            <span id="qualityScore">Quality: 94%</span>
+          </div>
+          <article id="result"></article>
+        </div>
+      </section>
+
+      <section class="feature-strip" aria-label="Workflow benefits">
+        <div>
+          <strong>Clear scope</strong>
+          <span>Turns vague requests into delivery-ready replies.</span>
+        </div>
+        <div>
+          <strong>Fast handoff</strong>
+          <span>Useful for support, freelance proposals, and follow-ups.</span>
+        </div>
+        <div>
+          <strong>API-ready</strong>
+          <span>Designed to connect with a secure backend later.</span>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
